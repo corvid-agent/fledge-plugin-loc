@@ -1,0 +1,13 @@
+[plugin]
+name = "fledge-plugin-loc"
+version = "0.1.0"
+description = "Count lines of code by language"
+author = "CorvidLabs"
+
+[[commands]]
+name = "loc"
+description = "Count lines of code grouped by language"
+binary = "bin/fledge-loc"
+
+[hooks]
+post_install = "bin/build.sh"
