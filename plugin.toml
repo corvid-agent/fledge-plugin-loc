@@ -8,6 +8,3 @@ author = "CorvidLabs"
 name = "loc"
 description = "Count lines of code grouped by language"
 binary = "bin/fledge-loc"
-
-[hooks]
-build = "bin/build.sh"
