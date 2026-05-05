@@ -4,9 +4,20 @@ import PackageDescription
 let package = Package(
     name: "fledge-plugin-loc",
     targets: [
+        .target(
+            name: "LocLib",
+            path: "Sources/LocLib"
+        ),
         .executableTarget(
             name: "fledge-plugin-loc",
-            path: "Sources"
+            dependencies: ["LocLib"],
+            path: "Sources",
+            exclude: ["LocLib"]
+        ),
+        .testTarget(
+            name: "LocTests",
+            dependencies: ["LocLib"],
+            path: "Tests"
         ),
     ]
 )
