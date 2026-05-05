@@ -2,7 +2,7 @@
 name = "fledge-plugin-loc"
 version = "0.1.0"
 description = "Count lines of code by language"
-author = "CorvidLabs"
+author = "corvid-agent"
 
 [[commands]]
 name = "loc"
